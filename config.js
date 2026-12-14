@@ -66,5 +66,8 @@ const firebaseConfig = {
   appId: "1:1088559406899:web:0ba016abfb1c0a6561a846",
 };
 
-return { POLL_TITLE, HR_PASSWORD, POLLS, firebaseConfig };
+// Страница для вывески (signage.html): как часто сменять номинации, в секундах
+const SIGNAGE_SECONDS = 15;
+
+return { POLL_TITLE, HR_PASSWORD, POLLS, firebaseConfig, SIGNAGE_SECONDS };
 })();
